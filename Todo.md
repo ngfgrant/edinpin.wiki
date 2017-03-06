@@ -3,8 +3,11 @@
 * Setup your IDE - download https://www.jetbrains.com/idea/download/
 * Clone the git repo to your local machine 
 
-**Issues to create for each milestone **
+*Issues to create for each milestone *
 * "Create HTML page"
 * "Create Controller" 
 * "Create Database table" 
 * "Create Routes"
+
+*Read Ninja Docs* 
+http://www.ninjaframework.org/documentation/getting_started/installing_ninja.html
